@@ -1,0 +1,34 @@
+{
+  "app-id": "io.github.gameradar.GameRadar",
+  "runtime": "org.kde.Platform",
+  "runtime-version": "6.6",
+  "sdk": "org.kde.Sdk",
+  "command": "GameDealsViewer",
+  "finish-args": [
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--share=network",
+    "--share=ipc",
+    "--device=dri"
+  ],
+  "modules": [
+    {
+      "name": "gameradar",
+      "buildsystem": "cmake-ninja",
+      "builddir": true,
+      "config-opts": [
+        "-DCMAKE_BUILD_TYPE=Release"
+      ],
+      "sources": [
+        {
+          "type": "dir",
+          "path": "."
+        }
+      ],
+      "post-install": [
+        "mv /app/share/applications/gameradar.desktop /app/share/applications/io.github.gameradar.GameRadar.desktop",
+        "desktop-file-edit --set-key=Exec --set-value=GameDealsViewer /app/share/applications/io.github.gameradar.GameRadar.desktop"
+      ]
+    }
+  ]
+}

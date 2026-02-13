@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=GameRadar
+Comment=Steam, Epic Games & GOG Deals Viewer
+Icon=io.github.gameradar.GameRadar
+Exec=gameradar
+Terminal=false
+Categories=Game;Utility;
+Keywords=games;deals;steam;epic;gog;

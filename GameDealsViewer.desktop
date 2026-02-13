@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Game Deals Viewer
+GenericName=Game Promotions Viewer
+Comment=Przeglądaj promocje Steam i darmowe gry Epic Games
+Exec=GameDealsViewer
+Icon=applications-games
+Terminal=false
+Categories=Game;Network;Qt;
+Keywords=steam;epic;games;deals;promocje;gry;
+StartupNotify=true
+StartupWMClass=GameDealsViewer
